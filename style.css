@@ -1,0 +1,261 @@
+/* =========================
+   GLOBAL
+========================= */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #0f172a;
+  color: #f1f5f9;
+  margin: 0;
+  padding: 20px;
+}
+
+h1, h2, h3 {
+  text-align: center;
+}
+
+h2 {
+  margin-top: 40px;
+  color: #22c55e;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+
+/* =========================
+   MAIN BUTTON
+========================= */
+#btnStart {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 24px;
+  background: #22c55e;
+  border: none;
+  border-radius: 10px;
+  color: #022c22;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#btnStart:hover {
+  background: #16a34a;
+  transform: scale(1.05);
+}
+
+
+/* =========================
+   GROUPS
+========================= */
+.groups-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.group-card {
+  background: #1e293b;
+  border-radius: 16px;
+  padding: 15px;
+  width: 280px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.2s;
+}
+
+.group-card:hover {
+  transform: translateY(-5px);
+}
+
+.group-card h3 {
+  margin-top: 0;
+  color: #38bdf8;
+}
+
+
+/* =========================
+   GROUPS TABLE
+========================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background: #334155;
+  padding: 8px;
+}
+
+td {
+  text-align: center;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background: #263548;
+}
+
+.qualified {
+  background: #14532d !important;
+  color: #bbf7d0;
+  font-weight: bold;
+}
+
+
+/* =========================
+   GRUPS MATCHES
+========================= */
+.toggle-matches {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #38bdf8;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.toggle-matches:hover {
+  background: #0ea5e9;
+}
+
+.matches-hidden {
+  display: none;
+  margin-top: 15px;
+}
+
+.matches-hidden.active {
+  display: block;
+}
+
+.group-match {
+  background: #0f172a;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  text-align: center;
+}
+
+
+/* =========================
+   KNOCKOUT
+========================= */
+#knockout {
+  margin-top: 60px;
+}
+
+.bracket {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  overflow-x: auto;
+  padding: 20px;
+}
+
+.round {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 260px;
+}
+
+.round h3 {
+  color: #38bdf8;
+}
+
+.round:nth-child(2) {
+  margin-top: 60px;
+}
+
+.round:nth-child(3) {
+  margin-top: 120px;
+}
+
+.round:nth-child(4) {
+  margin-top: 180px;
+}
+
+.match {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.2s;
+}
+
+.match:hover {
+  transform: translateY(-5px);
+}
+
+
+/* =========================
+   KNOCKOUT TEAMS
+========================= */
+.team-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.team-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.team-info img {
+  width: 28px;
+  height: 20px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.divider {
+  height: 1px;
+  background: rgba(255,255,255,0.2);
+  margin: 8px 0;
+}
+
+
+/* =========================
+   FINAL RESULT
+========================= */
+.penalty {
+  font-size: 12px;
+  color: #facc15;
+  margin-top: 8px;
+  text-align: center;
+}
+
+.winner-box {
+  margin-top: 10px;
+  background: #0f172a;
+  padding: 8px;
+  border-radius: 8px;
+  text-align: center;
+  color: #22c55e;
+  font-weight: bold;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .bracket {
+    justify-content: flex-start;
+  }
+
+  .group-card {
+    width: 100%;
+  }
+}
